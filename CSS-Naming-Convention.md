@@ -1,6 +1,17 @@
 # 공통
 들여쓰기는 공백(space) 2문자를 사용한다.
+```
+//bad
+.a {
+    color: red;
+}
 
+// good
+.a {
+  color: red;
+}
+
+```
 
 
 # css 작명규칙(Naming Convention)
@@ -13,6 +24,11 @@
 * id 사용을 금지_한다.
 * 태그 선택자의 사용을 지양한다.
 
+```
+aaa
+```
+
+* 
 
 # scss 작업 규칙
 
