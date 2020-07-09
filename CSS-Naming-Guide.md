@@ -108,11 +108,11 @@
 ```
 
 * 최 상위 공통 선택자 '*'는 웹 페이지의 성능을 떨어뜨리고, Internet Explorer에서는 주석까지 영향을 받을 수 있으므로 사용하지 않는다.
+* naming 정의 시 prefix, subfix, suffix를 최대한 활용한다.
+* 가급적 grid, float 사용을 자제한다.
 
 
-
-
-## css 작명규칙(Naming Convention)
+## css 작명규칙
 * 소문자, 숫자, 하이픈(-)만을 이용해서 작명한다.
 * **여러단어의 조합은 하이픈(-)으로 연결**하여 작명한다.(가급적 3개 이상이 되지 않도록 한다)
 * 줄임에 경우 **명확한 것만 줄임**을 사용한다(ex message => msg, facebook => fb, text => txt, image => img)
@@ -257,10 +257,6 @@
 // good
 .sample {border-bottom: 0;}
 ```
-
-## 기타
-* 가급적 grid, float 사용을 자제한다.
-
 
 
 ## 참조 
