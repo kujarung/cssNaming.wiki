@@ -176,9 +176,15 @@
 .pop-container .content-font {font-size:12px;}
 ```
 
+* border가 없을 경우에는 none 대신 0을 사용한다.
+```
+// bad
+.sample {border-bottom: none;}
 
+// good
+.sample {border-bottom: 0;}
+```
 
-## scss 작업 규칙
 ## 기타
 * 가급적 grid, float 사용을 자제한다.
 
