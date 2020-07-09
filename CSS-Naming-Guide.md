@@ -108,7 +108,6 @@
 ```
 
 * 최 상위 공통 선택자 '*'는 웹 페이지의 성능을 떨어뜨리고, Internet Explorer에서는 주석까지 영향을 받을 수 있으므로 사용하지 않는다.
-* naming 정의 시 prefix, subfix, suffix를 최대한 활용한다.
 * 가급적 grid, float 사용을 자제한다.
 
 
