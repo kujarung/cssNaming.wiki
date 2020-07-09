@@ -85,7 +85,7 @@
 <input type="text" id="user_id" title="사용자ID"    **class="input_txt" style="width:100px"**   >
 ```
 
-* 선택자, 속성 사이에는 1칸의 공백을 둔다.
+* 속성과 값 사이에 한칸의 여백을 둔다.
 
 ```
 // bad
@@ -108,14 +108,46 @@
 ```
 
 * 최 상위 공통 선택자 '*'는 웹 페이지의 성능을 떨어뜨리고, Internet Explorer에서는 주석까지 영향을 받을 수 있으므로 사용하지 않는다.
+
+
+
+
 ## css 작명규칙(Naming Convention)
 * 소문자, 숫자, 하이픈(-)만을 이용해서 작명한다.
 * **여러단어의 조합은 하이픈(-)으로 연결**하여 작명한다.(가급적 3개 이상이 되지 않도록 한다)
 * 줄임에 경우 **명확한 것만 줄임**을 사용한다(ex message => msg, facebook => fb, text => txt, image => img)
-* **공통으로 사용할때는 커스텀**을 붙인다.(ex 공통 select => custom-select)
-* 중첩 클래스에 경우 최대 3개를 넘지 않도록 한다 프레임워크 css무력화 제외.(ex .custom-input.yellow.active)
+```
+//bad
+.tc {text-align: center;}
+
+// good
+.fb-size {width: 500px;}
+```
+* **공통으로 사용할때는 커스텀**을 붙여 작명한다.
+```
+.custom-input {
+  width: 500px;
+  height: 300px;
+}
+```
+* 중첩 클래스에 경우 최대 3개를 넘지 않도록 한다.
+```
+// bad
+.a.b.c.d {color: red;}
+
+
+// good
+.a.b.c {color: red;}
+```
 * id 사용을 금지 한다.
 * 태그 선택자의 사용을 지양한다.
+```
+// bad
+.sample > div {width: 100px;}
+
+// good
+.sample .sample2 {width: 100px;}
+```
 * 적절한 시맨틱한 태그를 사용한다.
 * 축약 가능할 경우 축약형을 사용한다.(단 background에 경우 축약형을 사용하지 않는다)
 ```
