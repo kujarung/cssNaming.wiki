@@ -175,6 +175,48 @@
 * 선언(속성) 순서는 아래의 규칙을 따른다.
 
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FdiEEK0%2FbtqxWc8083c%2FHxfiqurJJ2hjaQs0VchkD1%2Fimg.png)
+```
+.sample {
+  // 1. 레이아웃
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  top: 50px;
+  bottom: 30px;
+  left: 30px;
+
+  // 2. box
+  box-sizing: border-box;
+  box-shadow: inset;
+  width: 500px;
+  height: 300px;
+  margin: 50px;
+  padding: 30px;
+  border: 1px solid red;
+  border-radius: 50px;
+
+  // 3. background
+  background-attachment: fixed;
+  background-color: red;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  
+  // 4. font
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: .3rem;
+  text-align: center;
+  white-space: nowrap;
+
+  // 기타 
+  cursor: pointer;
+  transition: ease;
+}
+
+```
+
 
 * 다음 HTML의 기본 템플릿 구조를 따른다.
 ```
